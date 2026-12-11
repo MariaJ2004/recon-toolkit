@@ -1,0 +1,6 @@
+# Requisitos de los scripts de Python
+#
+# header_analyzer.py y port_scanner.py usan SOLO la biblioteca estándar
+# de Python 3.9+, por lo que no necesitan paquetes externos.
+#
+# Si más adelante se añaden dependencias, colócalas aquí.

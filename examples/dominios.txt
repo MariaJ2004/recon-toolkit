@@ -1,0 +1,6 @@
+# Lista de dominios de ejemplo para header_analyzer.py
+# Una entrada por línea. Las líneas con # se ignoran.
+# Sustituye estos valores por dominios propios o autorizados.
+
+https://example.com
+https://www.wikipedia.org

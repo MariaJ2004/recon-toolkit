@@ -1,0 +1,19 @@
+# Resultados de escaneos (no subir datos de clientes/objetivos)
+results/
+informes/
+*.csv
+*.json
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
