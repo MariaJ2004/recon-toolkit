@@ -476,6 +476,12 @@ def banner() -> None:
 
 def main(argv: Iterable[str] | None = None) -> int:
     args = parse_args(argv)
+    # Evita problemas de codificación en consolas de Windows (cp1252).
+    if hasattr(sys.stdout, "reconfigure"):
+        try:
+            sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:  # noqa: BLE001
+            pass
     colorize(not args.no_color and sys.stdout.isatty())
     banner()
 
